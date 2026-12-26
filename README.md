@@ -1,5 +1,7 @@
 # Pack Mate
 
+**[Open Pack Mate](https://pack-mate.mostlyhandy.workers.dev/)** · Web preview · No account needed
+
 Pack Mate creates packing checklists from a trip's travel mode, purpose, climate, duration, distance, companions, and photography gear. It comes with seven trip presets and 196 editable item templates across 16 categories.
 
 Track packing progress, departure countdowns, and time in guided packing. On return, a separate checklist tracks everything you packed outbound plus items you picked up during the trip. Add a destination to see the Open-Meteo forecast and use the forecast’s suggested climate or choose your own.
