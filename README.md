@@ -1,6 +1,6 @@
 # Pack Mate
 
-**[Open Pack Mate](https://pack-mate.mostlyhandy.workers.dev/)** · [Web preview notes](CHANGELOG.md) · No account needed
+**[Open Pack Mate](https://pack-mate.mostlyhandy.workers.dev/)** · [Web preview notes](https://github.com/mostlyhandy/pack-mate/releases/tag/v0.1.0-preview.1) · [Changelog](CHANGELOG.md) · No account needed
 
 Pack Mate creates packing checklists from a trip's travel mode, purpose, climate, duration, distance, companions, and photography gear. It comes with seven trip presets and 196 editable item templates across 16 categories.
 
@@ -40,7 +40,7 @@ Run `bun run smoke:electron` for the desktop end-to-end check. On headless Linux
 
 Publish **only** the contents of `dist/web` together on a static HTTPS host. Serve the app at a stable URL ending in a slash. Relative links and the worker scope support a subdirectory. Revalidate `sw.js` and `index.html` on each visit. When releasing or rolling back, replace the full build and close all app tabs so the new worker can activate. The cache stores versioned app files separately from trips.
 
-Run `bunx playwright-core install chromium webkit` once. `bun run smoke:web` checks the production app at a nested path using a disposable Chromium profile. `PACK_MATE_WEBKIT=1 bun run smoke:web` runs the same flow with WebKit. Each creates a trip, disconnects, updates both packing lists, opens a fresh tab offline and transfers a JSON backup to an isolated second browser profile. Also check installation and restart on an iPhone before release.
+Run `bunx playwright-core install chromium webkit` once. `bun run smoke:web` checks the production app at a nested path using a disposable Chromium profile. `PACK_MATE_WEBKIT=1 bun run smoke:web` runs the same flow with WebKit. Each creates a trip, disconnects, updates both packing lists, opens a fresh tab offline and transfers a JSON backup to an isolated second browser profile. Also check installation and restart on an iPhone before a stable release.
 
 ## Packing rules
 
