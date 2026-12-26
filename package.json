@@ -1,0 +1,72 @@
+{
+  "name": "pack-mate",
+  "productName": "Pack Mate",
+  "version": "0.1.0",
+  "description": "Trip planning and packing checklists",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "./out/main/index.js",
+  "packageManager": "bun@1.5.0",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "start": "electron-vite preview",
+    "build": "electron-vite build",
+    "dev:web": "vite --config vite.web.config.ts",
+    "build:web": "vite build --config vite.web.config.ts",
+    "preview:web": "vite preview --config vite.web.config.ts",
+    "typecheck": "tsc --noEmit",
+    "check:effect": "bun scripts/check-effect.ts",
+    "test": "vitest run",
+    "smoke:web": "bun run build:web && bun scripts/smoke/web.ts",
+    "smoke:electron": "bun run build && bun scripts/smoke/electron.ts",
+    "package:mac": "bun run build && electron-builder --mac"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.17.4",
+    "effect": "^4.2.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "lucide-react": "^0.555.0",
+    "playwright-core": "1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "trustedDependencies": ["electron"],
+  "overrides": {
+    "@electron/asar": "^4.3.4",
+    "glob": "^14.0.9",
+    "tar": "^8.1.12",
+    "app-builder-lib": {
+      "minimatch": "^11.0.20",
+      "semver": "^7.8.6"
+    },
+    "@electron/universal": {
+      "minimatch": "^11.0.20"
+    }
+  },
+  "build": {
+    "appId": "com.nvc.packmate",
+    "directories": { "output": "release" },
+    "files": ["out/main/**", "out/preload/**", "out/renderer/**", "package.json"],
+    "asarUnpack": ["**/*.node"],
+    "npmRebuild": false,
+    "mac": {
+      "category": "public.app-category.travel",
+      "icon": "assets/icon.icns",
+      "target": ["dmg", "zip"]
+    }
+  }
+}
