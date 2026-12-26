@@ -1,6 +1,6 @@
 # Pack Mate
 
-**[Open Pack Mate](https://pack-mate.mostlyhandy.workers.dev/)** · Web preview · No account needed
+**[Open Pack Mate](https://pack-mate.mostlyhandy.workers.dev/)** · [Web preview notes](CHANGELOG.md) · No account needed
 
 Pack Mate creates packing checklists from a trip's travel mode, purpose, climate, duration, distance, companions, and photography gear. It comes with seven trip presets and 196 editable item templates across 16 categories.
 
@@ -60,6 +60,10 @@ The packing rules run on the device. The browser saves each edit in an IndexedDB
 
 This is an early web release. Offline flows have been exercised in Chromium and WebKit at phone widths. Installation on an iPhone still needs a real-device check. Keep an exported copy of your trip.
 
-[Report a problem](https://github.com/mostlyhandy/pack-mate/issues) with your browser, device and steps to reproduce. Use a made-up trip and leave out personal details.
+[Report a bug](https://github.com/mostlyhandy/pack-mate/issues/new/choose) with your browser, device and steps to reproduce. Use a made-up trip and leave out personal details. For security problems, [send a private report](https://github.com/mostlyhandy/pack-mate/security/advisories/new).
+
+[Ask a question](https://github.com/orgs/mostlyhandy/discussions/categories/q-a) or [share a feature idea](https://github.com/orgs/mostlyhandy/discussions/categories/ideas). Put “Pack Mate” in the title so other travelers can find it.
+
+Small, focused fixes are welcome. Read [how to contribute](https://github.com/mostlyhandy/.github/blob/main/CONTRIBUTING.md) and [how to check a change](AGENTS.md) first. Please discuss new features before building them.
 
 [MIT license](LICENSE) · [Mostly Handy](https://github.com/mostlyhandy)
